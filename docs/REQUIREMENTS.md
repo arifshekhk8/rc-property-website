@@ -2,7 +2,7 @@
 
 Last updated 21 November 2026.
 
-**Confirmed** means Arif answered it directly, or passed it on from the manager or company. **Recommended** means it's our proposal. **Open** means it still needs an answer.
+**Confirmed** means Arif answered it directly or passed it on. R01–R24 came from the company brief and the manager. From 21 November the supervisor sets this project's requirements, and the supervisor's word wins where they conflict (D27). **Recommended** means it's our proposal. **Open** means it still needs an answer.
 
 ## Confirmed
 
@@ -20,7 +20,7 @@ Last updated 21 November 2026.
 | R10 | An AI assistant with free-text chat in Bangla and English |
 | R11 | Interested visitors get an approved staff contact and can send their details to authorised staff |
 | R12 | With permission, collect only name, phone, chosen plot and an optional short message |
-| R13 | No customer accounts, login, appointments, reservations or payments |
+| R13 | No customer accounts, login, appointments, reservations or payments. *Accounts and login are under review: see R25* |
 | R14 | Priorities: UI/UX, accessibility, security, privacy, simplicity, maintainability |
 | R15 | About 1–1.5 months of work; a teammate maintains the site afterwards |
 | R16 | A private GitHub repo with a protected `main`. It's under Arif's account for now; company ownership is pending |
@@ -32,6 +32,7 @@ Last updated 21 November 2026.
 | R22 | Keep only the 14 selected V3 boards in the main folder (done) |
 | R23 | Build from V3 now, with sample media until real media arrives (done) |
 | R24 | Audit the build against the plan and security rules, using a private repo with focused commits (done) |
+| R25 | An authentication system with signup and login, required by the supervisor (D28). Scope still open (Q10) |
 
 Arif's first answer was "no personal data". It was later clarified to the four fields in R12, collected only after asking. ID documents, financial records, home addresses, customer uploads and payments stay out of scope.
 
@@ -104,11 +105,13 @@ Each listing needs a stable reference, title and description in both languages, 
 
 ## Out of scope
 
-Customer accounts and dashboards; appointments; booking, reservation or payment; customer uploads; native apps; advanced search or filters; clickable plot maps; CRM or team automation; referral and discount schemes; investment-return predictions; AI profiling of customers; push notifications; live-agent chat; a blog.
+Customer accounts and dashboards (under review, see R25); appointments; booking, reservation or payment; customer uploads; native apps; advanced search or filters; clickable plot maps; CRM or team automation; referral and discount schemes; investment-return predictions; AI profiling of customers; push notifications; live-agent chat; a blog.
 
 Possible later additions: SMS, advertising pixels, third-party analytics, embedded maps, public land documents, WhatsApp. A phone number is enough for launch unless the company wants more. Filters can come back if the catalog grows.
 
 ## Open questions
+
+Q01–Q09 are for the company; Q10 and Q11 are for the supervisor.
 
 | ID | We still need | Needed before |
 | --- | --- | --- |
@@ -121,6 +124,8 @@ Possible later additions: SMS, advertising pixels, third-party analytics, embedd
 | Q07 | Accurate facts, measurement convention, media files, usage rights and translations for both listings | Content and launch testing |
 | Q08 | Default language, the maintainer's skills, supported browsers and devices, sign-off on the V3 pages beyond the homepage | Design refinement |
 | Q09 | Recovery objectives and backup retention | Production readiness |
+| Q10 | Authentication scope: who can sign up (visitors, staff or both), how accounts are approved, what signed-in users can do, which fields we collect | Building the authentication system |
+| Q11 | Defence date, the supervisor's evaluation criteria, and which company inputs (Q01–Q09) still matter for the defence | Re-planning the remaining work |
 
 Unanswered questions stay open. Don't treat them as approved defaults.
 

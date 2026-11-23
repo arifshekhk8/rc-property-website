@@ -41,7 +41,7 @@ Changes made in this pass were not security-related: templates re-indented with 
 
 | Area | Done | Still needed before launch |
 | --- | --- | --- |
-| Public site | All pages in both languages with the V3 design; bilingual 404 | Manager and native-Bangla review, real-device accessibility and performance, remaining recovery states |
+| Public site | All pages in both languages with the V3 design; bilingual 404 | Supervisor and native-Bangla review, real-device accessibility and performance, remaining recovery states |
 | Catalog and media | Decimal facts, publication separate from availability, photo approval, normalised uploads | Draft revisions and review, approved contacts and location, real video and panorama upload, file cleanup (A12) |
 | Staff access | Named accounts, MFA-gated admin, real sign-in, lockout and logout tests, publish permission | Confirmed roles, recovery and access-review drills, proxy-aware lockout (A09), hosting-level rate limits |
 | Customer data | No inquiry storage, no chat transcripts; demo form saves nothing | Restricted inbox, consent record, recipient permissions, retention and deletion, abuse limits, logging and backup inventory |

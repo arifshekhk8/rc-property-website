@@ -15,7 +15,7 @@ Arif asked for about 1–1.5 months from 15 October. The baseline was six weeks,
 | 4. Verification | 12–18 Nov | Not started here |
 | 5. Deployment and handover | 19–26 Nov | Not started; no host or domain yet |
 
-The 26 November target won't be met from this repo. Work moved to `rcpdl-website` on 7 November (D25). Launch dates depend on the company's answers to Q01–Q09 and need re-planning there.
+The 26 November target came from the company brief. Since 21 November this repo is Arif's practicum defence project (D27), so plan the remaining work around the defence date and the supervisor's requirements (Q11). The next feature is the authentication system (D28).
 
 ## Build order
 

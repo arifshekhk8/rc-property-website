@@ -4,13 +4,14 @@ Last updated 21 November 2026.
 
 ## Current state
 
-The foundation build is complete and checked. It is a working local preview, not something ready to launch. Feature work continues in `rcpdl-website` (D25 in [DECISIONS.md](DECISIONS.md)).
+The foundation build is complete and checked. It is a working local preview for the practicum, not a public launch. The supervisor's next requirement is an authentication system (D28 in [DECISIONS.md](DECISIONS.md)).
 
 | Area | State |
 | --- | --- |
 | Public pages (EN/BN) | Built: Home, Projects, both project pages, Gallery with photo viewer, Virtual Site Visit (sample video and 360° view), About, Contact, demo inquiry and receipt, draft Privacy and Terms, 404 |
 | Content | Two sample listings and one FAQ from `seed_demo`; every fact and image is labelled as a sample |
 | Staff area | Django admin at `/staff/`, password + authenticator code, publish permission, photo upload with approval |
+| Authentication | Staff sign-in with password + authenticator code exists. The supervisor's authentication system (signup and login) is not built yet (D28, Q10) |
 | Inquiries | Demo only: the form validates input but never stores or sends it |
 | AI assistant | A dialog that says AI is coming later; no provider connected |
 | Deployment | None: no host, domain or production database |
@@ -40,6 +41,7 @@ The foundation build is complete and checked. It is a working local preview, not
 - Gave the 404 page its own text in both languages ("Page not found"), with buttons to the home page and to projects. It used to say "Project information is being updated." Added a test for it.
 - Rewrote every doc as short internal working notes. Removed stale status lines and references to tooling the project never used, and deleted `design/concepts/v3/NEXT_STEPS.md` (its checklist is now in REQUIREMENTS.md).
 - Logged the review's open findings as A07–A14 in SECURITY_AUDIT.md.
+- Separated this project from the company's `rcpdl-website`: this repo now follows the supervisor's requirements (D27), and the supervisor's authentication requirement is recorded (D28).
 - Organised the folder: planning docs moved into `docs/`, the supplied originals into `docs/supplied/`, and the sample-media prompts out of the public static folder (fixes A14).
 
 ## Latest checks (21 November 2026, local)
@@ -70,14 +72,15 @@ From the 21 November review. Details, file references and suggested fixes are in
 
 ## Next steps
 
-If work resumes in this repo (otherwise these carry over to `rcpdl-website`):
-
 1. Review and merge [PR #5](https://github.com/arifshekhk8/rc-property-website/pull/5).
-2. Fix A07–A09 before any deployment; A10–A13 when convenient.
-3. Staff draft/review/publish workflow, editable public contacts, real video and panorama upload.
-4. Private inquiry inbox with a consent record, recipient permissions, abuse limits and retention. Use synthetic data until the company answers Q03–Q05.
-5. The AI adapter, only after the inquiry boundary exists and the company settles Q06.
-6. Replace samples with approved facts and media, get a native Bangla review, then staging, backups, independent review and launch.
+2. Agree the authentication system's scope with the supervisor (Q10), then build it (D28).
+3. Fix A07–A09 before any deployment; A10–A13 when convenient.
+4. Staff draft/review/publish workflow, editable public contacts, real video and panorama upload.
+5. Private inquiry inbox with a consent record, recipient permissions, abuse limits and retention. Use synthetic data until the company answers Q03–Q05.
+6. The AI adapter, only after the inquiry boundary exists and the company settles Q06.
+7. Replace samples with approved facts and media, get a native Bangla review, then staging, backups, independent review and launch.
+
+Items 4–7 come from the original company brief. Check with the supervisor which of them the defence needs (Q11).
 
 ## Supplied file hashes
 
@@ -95,5 +98,5 @@ Recorded on 15 October 2026 before any work; rechecked on 21 November 2026 after
 | --- | --- |
 | 15 Oct 2026 | Scope analysis, research and the first docs; V1 and V2 designs; V2 imagery corrections |
 | 23 Oct 2026 | Manager feedback; three V3 homepage options and Open Horizon chosen; full V3 pack; build approved and foundation built; audit; private repo and CI |
-| 7–8 Nov 2026 | Work continued in `rcpdl-website`; v0.2.0 released there |
-| 21 Nov 2026 | Code review; templates re-indented; 404 page fixed; docs rewritten |
+| 7 Nov 2026 | The company's version split off into its own repo (`rcpdl-website`), a separate project from then on |
+| 21 Nov 2026 | Code review; templates re-indented; 404 page fixed; docs rewritten; folder organised; projects separated, with the supervisor's authentication requirement recorded |

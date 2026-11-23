@@ -2,7 +2,7 @@
 
 Last updated 21 November 2026.
 
-Accepted decisions, oldest first. "Arif" means Arif made the decision or passed it on from the manager or company. A later decision overrides an earlier one; update the affected docs when that happens.
+Accepted decisions, oldest first. "Arif" means Arif made the decision or passed it on from the manager or company. From 21 November the supervisor sets this project's requirements (D27). A later decision overrides an earlier one; update the affected docs when that happens.
 
 ## Accepted
 
@@ -16,7 +16,7 @@ Accepted decisions, oldest first. "Arif" means Arif made the decision or passed 
 | D06 | 15 Oct | Staff administration is required; who does what is still open (Q03) |
 | D07 | 15 Oct | Free-text bilingual AI assistant. Arif chose this over a guided-menu assistant |
 | D08 | 15 Oct | With permission, collect only name, phone, chosen plot and an optional short message. This clarifies Arif's earlier "no personal data" answer |
-| D09 | 15 Oct | No customer accounts, appointments, bookings or payments |
+| D09 | 15 Oct | No customer accounts, appointments, bookings or payments *(accounts revisited by D28)* |
 | D10 | 15 Oct | Premium, welcoming design for ages 35–60; accessibility, security and privacy come first |
 | D11 | 15 Oct | Timeline of about 1–1.5 months; a teammate maintains the site afterwards |
 | D12 | 15 Oct | Write the planning docs before building; never change the supplied files |
@@ -32,8 +32,10 @@ Accepted decisions, oldest first. "Arif" means Arif made the decision or passed 
 | D22 | 23 Oct | Keep only the 14 selected V3 boards in the main folder and archive the rest |
 | D23 | 23 Oct | Arif: "Okay lets start." Build from V3 with sample photos, video and 360° imagery |
 | D24 | 23 Oct | Audit the build against the plan and security rules, fix the gaps, and push to a new private repo in focused commits |
-| D25 | 7 Nov | Continue development in a new private repo, `rcpdl-website`. This repo keeps the foundation and changes only when Arif asks |
+| D25 | 7 Nov | Continue development in a new private repo, `rcpdl-website`. This repo keeps the foundation and changes only when Arif asks *(replaced by D27)* |
 | D26 | 21 Nov | Arif asked for a code review, then the template cleanup, the 404 fix, a docs rewrite and a tidier folder layout in this repo. The docs are internal working notes |
+| D27 | 21 Nov | This repo is Arif's university practicum defence project and is separate from the company's `rcpdl-website`. The supervisor's rules apply here; the manager's rules apply there. Nothing is carried between the two repos |
+| D28 | 21 Nov | Supervisor: the project needs an authentication system with signup and login. Scope still open (Q10) |
 
 ## Engineering choices (made during the build, 23 October)
 
