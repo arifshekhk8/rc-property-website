@@ -54,7 +54,7 @@ Open http://127.0.0.1:8000/en/ or http://127.0.0.1:8000/bn/. Staff setup and the
 ## Workspace layout
 
 ```text
-Intern_/
+rc-property-practicum/
   app/                      Django project: config, projects, website, templates, static, tests
   docs/                     planning, decisions, design direction, security, progress
   docs/supplied/            company-supplied originals: logo PNG (tracked), logo .ai and feature DOCX (local only)
