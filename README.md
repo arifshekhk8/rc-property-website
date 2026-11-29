@@ -1,12 +1,12 @@
 # RC Property Website
 
-Internal working notes. Last updated 21 November 2026.
+Internal working notes. Last updated 29 November 2026.
 
 ## What this is
 
 Arif's university practicum defence project: a bilingual (English/Bangla) Django website for RC Property Development Ltd., a sister concern of Real Capita Group. Visitors browse two land listings, Project 01 and Project 02, and send an inquiry. Staff edit content in an admin area that needs a password and an authenticator code.
 
-**Arif's supervisor sets the requirements for this project.** It began as internship work for RC Property and keeps that subject, but it is separate from the company's own website (`rcpdl-website`), which follows the manager's rules. Nothing is carried between the two repos.
+**Arif's supervisor sets the requirements for this project.** It is a standalone project: its code, documentation and local environment do not depend on any other repository or folder (D29).
 
 The company's exact registered name is not confirmed yet. Arif's first description was "Real Capita Plot Dev Lim."; the company website says "RC Property Development Ltd." This is Q01 in [REQUIREMENTS.md](docs/REQUIREMENTS.md#open-questions).
 

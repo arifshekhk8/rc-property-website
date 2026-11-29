@@ -1,6 +1,6 @@
 # Progress
 
-Last updated 21 November 2026.
+Last updated 29 November 2026.
 
 ## Current state
 
@@ -41,7 +41,7 @@ The foundation build is complete and checked. It is a working local preview for 
 - Gave the 404 page its own text in both languages ("Page not found"), with buttons to the home page and to projects. It used to say "Project information is being updated." Added a test for it.
 - Rewrote every doc as short internal working notes. Removed stale status lines and references to tooling the project never used, and deleted `design/concepts/v3/NEXT_STEPS.md` (its checklist is now in REQUIREMENTS.md).
 - Logged the review's open findings as A07–A14 in SECURITY_AUDIT.md.
-- Separated this project from the company's `rcpdl-website`: this repo now follows the supervisor's requirements (D27), and the supervisor's authentication requirement is recorded (D28).
+- Recorded that this repo follows the supervisor's requirements (D27), and the supervisor's authentication requirement (D28).
 - Organised the folder: planning docs moved into `docs/`, the supplied originals into `docs/supplied/`, and the sample-media prompts out of the public static folder (fixes A14).
 
 ## Latest checks (21 November 2026, local)
@@ -98,5 +98,5 @@ Recorded on 15 October 2026 before any work; rechecked on 21 November 2026 after
 | --- | --- |
 | 15 Oct 2026 | Scope analysis, research and the first docs; V1 and V2 designs; V2 imagery corrections |
 | 23 Oct 2026 | Manager feedback; three V3 homepage options and Open Horizon chosen; full V3 pack; build approved and foundation built; audit; private repo and CI |
-| 7 Nov 2026 | The company's version split off into its own repo (`rcpdl-website`), a separate project from then on |
-| 21 Nov 2026 | Code review; templates re-indented; 404 page fixed; docs rewritten; folder organised; projects separated, with the supervisor's authentication requirement recorded |
+| 21 Nov 2026 | Code review; templates re-indented; 404 page fixed; docs rewritten; folder organised; the supervisor's requirements and authentication requirement recorded |
+| 29 Nov 2026 | Recorded this repo as a standalone project (D29); removed references to other repositories from the docs |
